@@ -34,7 +34,7 @@ require (
 	github.com/prysmaticlabs/ethereumapis v0.0.0-20200909190233-a9190508298e
 	github.com/prysmaticlabs/go-bitfield v0.0.0-20200618145306-2ae0807bef65
 	github.com/prysmaticlabs/prysm v1.0.0-alpha.25.0.20200917185001-3db678499074
-	github.com/sirupsen/logrus v1.6.0
+	github.com/sirupsen/logrus v1.8.3
 	github.com/stripe/stripe-go/v72 v72.24.0
 	github.com/swaggo/http-swagger v1.3.3
 	github.com/swaggo/swag v1.8.9
@@ -85,7 +85,6 @@ require (
 	github.com/josharian/intern v1.0.0 // indirect
 	github.com/jstemmer/go-junit-report v0.9.1 // indirect
 	github.com/knq/sysutil v0.0.0-20191005231841-15668db23d08 // indirect
-	github.com/konsorten/go-windows-terminal-sequences v1.0.3 // indirect
 	github.com/mailru/easyjson v0.7.6 // indirect
 	github.com/matttproud/golang_protobuf_extensions v1.0.1 // indirect
 	github.com/minio/sha256-simd v0.1.1 // indirect
